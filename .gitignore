@@ -1,0 +1,8 @@
+.env
+storage/
+.venv/
+node_modules/
+.next/
+.preview/
+__pycache__/
+*.tsbuildinfo
